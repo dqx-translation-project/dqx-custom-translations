@@ -1,0 +1,305 @@
+{
+  "1": {
+    "今月の新商品": "This Month's New Items"
+  },
+  "2": {
+    "へんげの杖": "Mod Rods"
+  },
+  "3": {
+    "お得なセット ": "Great Value Sets"
+  },
+  "4": {
+    "クローバーバッグアイテム": "Clover Bag Items"
+  },
+  "5": {
+    "劇場アイテム": "Theatre Items"
+  },
+  "6": {
+    "バトル便利アイテム": "Handy Battle Items"
+  },
+  "7": {
+    "おしゃれ便利アイテム": "Handy Stylish Items"
+  },
+  "8": {
+    "チケット系アイテム": "Ticket Items"
+  },
+  "9": {
+    "仮装メイク道具": "Makeup Kits"
+  },
+  "10": {
+    "装備セット": "Equipment Sets"
+  },
+  "11": {
+    "ハウジングセット": "Housing Sets"
+  },
+  "12": {
+    "その他セット": "Other Sets"
+  },
+  "13": {
+    "片手剣": "Swords"
+  },
+  "14": {
+    "両手剣": "Greatswords"
+  },
+  "15": {
+    "短剣": "Knives"
+  },
+  "16": {
+    "スティック": "Wands"
+  },
+  "17": {
+    "両手杖": "Staves"
+  },
+  "18": {
+    "ヤリ": "Spears"
+  },
+  "19": {
+    "オノ": "Axes"
+  },
+  "20": {
+    "棍": "Rods"
+  },
+  "21": {
+    "ツメ": "Claws"
+  },
+  "22": {
+    "ムチ": "Whips"
+  },
+  "23": {
+    "扇": "Fans"
+  },
+  "24": {
+    "ハンマー": "Hammers"
+  },
+  "25": {
+    "ブーメラン": "Boomerangs"
+  },
+  "26": {
+    "弓": "Bows"
+  },
+  "27": {
+    "鎌": "Scythes"
+  },
+  "28": {
+    "武器": "Weapons"
+  },
+  "29": {
+    "盾": "Shields"
+  },
+  "30": {
+    "アタマ": "Weapons"
+  },
+  "31": {
+    "からだ上": "Torso"
+  },
+  "32": {
+    "からだ下": "Legs"
+  },
+  "33": {
+    "ウデ": "Hands"
+  },
+  "34": {
+    "足": "Feet"
+  },
+  "35": {
+    "顔アクセサリー ": "Face Accessories"
+  },
+  "36": {
+    "かさ": "Umbrellas"
+  },
+  "37": {
+    "装備品": "Equipment"
+  },
+  "38": {
+    "一人乗り": "Single Seater"
+  },
+  "39": {
+    "二人乗り": "Two-Seater"
+  },
+  "40": {
+    "四人乗り": "Four-Seater"
+  },
+  "41": {
+    "ドルボードプリズム": "Dolboard Prism"
+  },
+  "42": {
+    "レプリカ": "Replica"
+  },
+  "43": {
+    "人物": "Person"
+  },
+  "44": {
+    "モンスター": "Monster"
+  },
+  "45": {
+    "精霊": "Spirit"
+  },
+  "46": {
+    "生物": "Creature"
+  },
+  "47": {
+    "オリジナル": "Original"
+  },
+  "48": {
+    "ついてクンカプセル": "Pet Capsules"
+  },
+  "49": {
+    "しぐさ書": "Emote Books"
+  },
+  "50": {
+    "ポーズ書": "Pose Books"
+  },
+  "51": {
+    "スタンプ用の印章": "Chat Stamps"
+  },
+  "52": {
+    "表情の書": "Expression Books"
+  },
+  "53": {
+    "写真機用アイテム": "Photo Machine Items"
+  },
+  "54": {
+    "異界アスタルジア用衣装": "Astalgia Outfits"
+  },
+  "55": {
+    "アンルシア用衣装 ": "Anlucia Outfits"
+  },
+  "56": {
+    "おめかし衣装用ギフト": "Outfit Gifts"
+  },
+  "57": {
+    "モデルハウス": "Model Houses"
+  },
+  "58": {
+    "Ｓサイズ": "Small Size"
+  },
+  "59": {
+    "Ｍサイズ": "Medium Size"
+  },
+  "60": {
+    "Ｌサイズ": "Large Size"
+  },
+  "61": {
+    "家キット": "House Kits"
+  },
+  "62": {
+    "収納": "Storage"
+  },
+  "63": {
+    "棚": "Shelves"
+  },
+  "64": {
+    "ベッド": "Beds"
+  },
+  "65": {
+    "つくえ": "Desks"
+  },
+  "66": {
+    "いす": "Chairs"
+  },
+  "67": {
+    "バスタブ": "Bathtubs"
+  },
+  "68": {
+    "ゆか": "Floors"
+  },
+  "69": {
+    "かべ・はしら": "Walls/Pillars"
+  },
+  "70": {
+    "照明・ランプ": "Lighting/Lamps"
+  },
+  "71": {
+    "機能つき家具": "Functional Furniture"
+  },
+  "72": {
+    "キッチン": "Kitchens"
+  },
+  "73": {
+    "像": "Statues"
+  },
+  "74": {
+    "壁かけ家具": "Wall-Mounted"
+  },
+  "75": {
+    "花・植物": "Flowers/Plants"
+  },
+  "76": {
+    "その他家具": "Other Furniture"
+  },
+  "77": {
+    "家具": "Indoor Furniture"
+  },
+  "78": {
+    "像・人形": "Statues/Dolls"
+  },
+  "79": {
+    "かべ": "Walls"
+  },
+  "80": {
+    "はしら": "Pillars"
+  },
+  "81": {
+    "機能つき庭具": "Functional Furniture"
+  },
+  "82": {
+    "畑": "Fields"
+  },
+  "83": {
+    "ポスト": "Mailboxes"
+  },
+  "84": {
+    "モンスターのおうち": "Monster Houses"
+  },
+  "85": {
+    "その他庭具": "Other Furniture"
+  },
+  "86": {
+    "庭具": "Outdoor Furniture"
+  },
+  "87": {
+    "ハウジング": "Housing"
+  },
+  "88": {
+    "ハウスメイト": "Housemates"
+  },
+  "89": {
+    "プラコン男性衣装": "Men's Outfits"
+  },
+  "90": {
+    "プラコン女性衣装": "Women's Outfits"
+  },
+  "91": {
+    "口調・しぐさなど": "Speech, Emotes, etc."
+  },
+  "92": {
+    "仲間モンスターのおめかし": "Fellow Monster Makeover"
+  },
+  "93": {
+    "げんまの霊符": "Spirit Talismans"
+  },
+  "94": {
+    "錬金釜プリズム": "Alchemy Pot Prisms"
+  },
+  "95": {
+    "大富豪アイテム": "Tycoon Items"
+  },
+  "96": {
+    "ベルト強化アイテム特集": "Featured: Belt Enhancers"
+  },
+  "97": {
+    "クローバーのカギ特集": "Featured: Clover Keys"
+  },
+  "98": {
+    "オススメ商品": "Recommended Items"
+  },
+  "99": {
+    "ぬくぬく防寒そうび特集": "Featured: Warm 'n' Cozy"
+  },
+  "100": {
+    "クリスマス特集": "Featured: Christmas Wear"
+  },
+  "101": {
+    "季節の特集「秋」": "Featured: Autumn Season"
+  }
+}
