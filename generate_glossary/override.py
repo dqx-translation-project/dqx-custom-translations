@@ -2233,7 +2233,7 @@ OVERRIDE = {
     "旅の扉": "teleportal",
     "六聖陣": "Six Saints",
     "あさぎ": "light blue",
-    "スボバ": "Snowbattle",
+    "スボバ": "Snowbrawl",
     "魔創兵": "Evil Troop",
     "女教皇": "priestess",
     "そうび": "equipment",
@@ -3654,5 +3654,6 @@ OVERRIDE = {
     "マガツカゼ": "Winds of Malice",
     "アモレド": "Amored",
     "ジーク": "Sieg",
-    "リュウちゃん": "Drifty"
+    "リュウちゃん": "Drifty",
+    "スノーボールバトル": "Snowball Brawl"
 }
