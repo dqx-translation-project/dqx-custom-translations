@@ -30,7 +30,7 @@
     "豊穣の密林の　北東の浮島で\nモンスターを　７匹討伐する。": "Defeat 7 monsters on the Northeastward\nIsle in the Forest of Fertility."
   },
   "11": {
-    "輝きの草原の　南東の浮島で\nキラキラを　３回採集する。": "Collect 3 shiny spots in the Shining Meadow's\nSoutheastward Isle."
+    "輝きの草原の　南東の浮島で\nキラキラを　３回採集する。": "Collect 3 sparkly spots in the Shining Meadow's\nSoutheastward Isle."
   },
   "12": {
     "天星郷でけもの系のモンスターを　２０匹討伐する。": "Defeat 20 Beast monsters\nin the Firmament."
@@ -42,7 +42,7 @@
     "天星郷で虫系のモンスターを　２０匹討伐する。": "Defeat 20 Insect monsters\nin the Firmament."
   },
   "15": {
-    "豊穣の密林の　北東の浮島で\nキラキラを　３回採集する。": "Collect 3 shiny spots in the Forest of Fertility's\nNortheastward Isle."
+    "豊穣の密林の　北東の浮島で\nキラキラを　３回採集する。": "Collect 3 sparkly spots in the Forest of Fertility's\nNortheastward Isle."
   },
   "16": {
     "神話篇の最後の敵を　１匹討伐する。": "Defeat the Mythology story's final boss."
@@ -51,13 +51,13 @@
     "天星郷で物質系のモンスターを　２０匹討伐する。": "Defeat 20 Material monsters\nin the Firmament."
   },
   "18": {
-    "試みの荒野の　西の浮島で\nキラキラを　３回採集する。": "Collect 3 shiny spots in the Wilderness of\nTrial's Westward Isle."
+    "試みの荒野の　西の浮島で\nキラキラを　３回採集する。": "Collect 3 sparkly spots in the Wilderness of\nTrial's Westward Isle."
   },
   "19": {
     "フォーリオン造成地にいるモンスターを　２０匹討伐する。": "Defeat 20 monsters in the Fourion\nWorksite."
   },
   "20": {
-    "天涙の大水源の　スライム島で\nキラキラを　３回採集する。": "Collect 3 shiny spots on Slime Island\nin the Tears of Heaven."
+    "天涙の大水源の　スライム島で\nキラキラを　３回採集する。": "Collect 3 sparkly spots on Gooligan's Island\nin the Tears of Heaven."
   },
   "21": {
     "ヴァリーブートキャンプで　１回最後まで生存する。": "Survive one time in Valley Boot Camp."
@@ -93,7 +93,7 @@
     "レモンスライムクイズを　１回クリアする。": "Clear the Lemon Slime Quiz once."
   },
   "32": {
-    "フォーリオン造成地の　北の浮島で\nキラキラを　３回採集する。": "Collect 3 shiny spots in the Fourion Worksite's\nNorthward Isle."
+    "フォーリオン造成地の　北の浮島で\nキラキラを　３回採集する。": "Collect 3 sparkly spots in the Fourion Worksite's\nNorthward Isle."
   },
   "33": {
     "天涙の大水源にいるモンスターを　２０匹討伐する。": "Defeat 20 monsters in the\nTears of Heaven."
@@ -166,5 +166,20 @@
   },
   "56": {
     "フォーリオン造成地征伐！": "Fourion Worksite Cleanup!"
+  },
+  "57": {
+    "北東の浮島で採集！": "Northeastward Isle Pickup!"
+  },
+  "58": {
+    "南東の浮島で採集！": "Southeastward Isle Pickup!"
+  },
+  "59": {
+    "西の浮島で採集！": "Westward Isle Pickup!"
+  },
+  "60": {
+    "スライム島で採集！": "Gooligan's Island Pickup!"
+  },
+  "61": {
+    "北の浮島で採集！": "Northward Isle Pickup!"
   }
 }
